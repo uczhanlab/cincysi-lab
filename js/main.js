@@ -206,7 +206,7 @@
     mission() {
       return `
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-red">University of Cincinnati</p>
-        <h1 class="mt-4 text-3xl sm:text-4xl md:text-6xl font-bold leading-tight tracking-tight">
+        <h1 class="mt-4 text-3xl sm:text-4xl md:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
           ${esc(D.lab.tagline)}
         </h1>
         <p class="mt-5 sm:mt-6 max-w-2xl text-base sm:text-lg text-white/75 leading-relaxed">${esc(D.lab.mission)}</p>
