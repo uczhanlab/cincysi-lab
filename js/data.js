@@ -357,6 +357,12 @@ window.SITE_DATA = {
       download: true,
       credit: { label: "Recommended by", name: "Dr. Justin Zhan" },
       tags: []
+    },
+    {
+      name: "OSDEA",
+      description: "Semester-long UC program where teams build projects and compete for cash prizes.",
+      url: "https://vrushtipatel3.github.io/osdea/index.html",
+      tags: []
     }
   ]
 };
