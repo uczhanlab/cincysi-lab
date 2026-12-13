@@ -359,7 +359,7 @@ window.SITE_DATA = {
       tags: []
     },
     {
-      name: "OSDEA",
+      name: "Open Source Development and Entrepreneurship Association (OSDEA)",
       description: "Semester-long UC program where teams build projects and compete for cash prizes.",
       url: "https://vrushtipatel3.github.io/osdea/index.html",
       tags: []
